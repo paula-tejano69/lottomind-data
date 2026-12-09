@@ -46,6 +46,20 @@
 
 	<script>
 		function addLoadEvent(n){if(window.addEventListener)window.addEventListener("load",n,!1);else if(window.attachEvent)window.attachEvent("onload",n);else{var d=window.onload;window.onload=function(){d&&d(),n()}}}
+		function mPromoSlide(n) {
+			promo && (n == "up" ? promo.classList.add("popped") : (promo.classList.remove("popped"),
+				promo.classList.add("hidden")))
+		}
+		function setCookie(n, t, i) {
+			t || (t = n);
+			i || (i = 1);
+			var r = new Date;
+			r.setDate(r.getDate() + i);
+			document.cookie = n + "=" + t + "; expires=" + r.toUTCString() + "; path=/"
+		}
+		function deleteCookie(n) {
+			document.cookie = n + "=; expires=Thu, 01 Jan 1970 00:00:01 GMT;"
+		}
 	</script>
 
 	
@@ -256,6 +270,37 @@
 	</div>
 	
 	<div class="row">
+		
+			<div class="col-3">
+				<div class="result">
+					<div class="_result">
+						<div class="_date -sm">
+							<strong>December 7</strong>, 2026
+						</div>
+						<ul class="balls -sm">
+							
+									<li>3</li>
+								
+									<li>25</li>
+								
+									<li>35</li>
+								
+									<li>37</li>
+								
+									<li>47</li>
+								
+									<li class="bonus">4</li>
+								
+									<li class="multiplier" data-title="All Star">5</li>
+								
+						</ul>
+					</div>
+					<a href="/numbers/2026-12-07" title="View the payouts for Monday, December 7, 2026" class="_link">
+						<span></span>
+						<img src="/images/icons/next.svg" alt="View Payouts" >
+					</a>
+				</div>
+			</div>
 		
 			<div class="col-3">
 				<div class="result">
