@@ -1,6 +1,18 @@
 {
   "powerball": [
     {
+      "date": "Dec 9, 2026",
+      "nums": [
+        11,
+        19,
+        46,
+        47,
+        60
+      ],
+      "spec": 5,
+      "jackpot": ""
+    },
+    {
       "date": "Dec 7, 2026",
       "nums": [
         3,
@@ -227,18 +239,6 @@
       ],
       "spec": 1,
       "jackpot": ""
-    },
-    {
-      "date": "Oct 24, 2026",
-      "nums": [
-        4,
-        5,
-        15,
-        19,
-        55
-      ],
-      "spec": 19,
-      "jackpot": ""
     }
   ],
   "megamillions": [
@@ -425,6 +425,18 @@
   ],
   "ny_take5": [
     {
+      "date": "Dec 9, 2026",
+      "nums": [
+        4,
+        11,
+        20,
+        23,
+        34
+      ],
+      "spec": null,
+      "jackpot": ""
+    },
+    {
       "date": "Dec 8, 2026",
       "nums": [
         3,
@@ -591,21 +603,22 @@
       ],
       "spec": null,
       "jackpot": ""
-    },
-    {
-      "date": "Nov 24, 2026",
-      "nums": [
-        1,
-        8,
-        22,
-        27,
-        36
-      ],
-      "spec": null,
-      "jackpot": ""
     }
   ],
   "ny_lotto": [
+    {
+      "date": "Dec 9, 2026",
+      "nums": [
+        9,
+        15,
+        29,
+        32,
+        36,
+        40
+      ],
+      "spec": null,
+      "jackpot": ""
+    },
     {
       "date": "Dec 5, 2026",
       "nums": [
@@ -852,22 +865,21 @@
       ],
       "spec": null,
       "jackpot": ""
-    },
-    {
-      "date": "Sep 30, 2026",
-      "nums": [
-        17,
-        27,
-        31,
-        40,
-        46,
-        57
-      ],
-      "spec": null,
-      "jackpot": ""
     }
   ],
   "lottoamerica": [
+    {
+      "date": "Dec 9, 2026",
+      "nums": [
+        2,
+        5,
+        9,
+        26,
+        29
+      ],
+      "spec": 6,
+      "jackpot": ""
+    },
     {
       "date": "Dec 7, 2026",
       "nums": [
@@ -1035,21 +1047,21 @@
       ],
       "spec": 1,
       "jackpot": ""
-    },
-    {
-      "date": "Nov 4, 2026",
-      "nums": [
-        10,
-        25,
-        28,
-        42,
-        45
-      ],
-      "spec": 7,
-      "jackpot": ""
     }
   ],
   "millionaireforlife": [
+    {
+      "date": "Dec 9, 2026",
+      "nums": [
+        1,
+        14,
+        18,
+        35,
+        55
+      ],
+      "spec": null,
+      "jackpot": "$1M/year"
+    },
     {
       "date": "Dec 8, 2026",
       "nums": [
@@ -1277,23 +1289,23 @@
       ],
       "spec": null,
       "jackpot": "$1M/year"
-    },
-    {
-      "date": "Nov 19, 2026",
-      "nums": [
-        1,
-        15,
-        27,
-        28,
-        41
-      ],
-      "spec": null,
-      "jackpot": "$1M/year"
     }
   ],
-  "_updated": "2026-12-09T15:55:48Z",
+  "_updated": "2026-12-10T17:42:07Z",
   "_source": "GitHub Actions \u2014 v8 with nosyapi",
   "2by2": [
+    {
+      "date": "Dec 9, 2026",
+      "nums": [
+        5,
+        23
+      ],
+      "spec": [
+        6,
+        8
+      ],
+      "jackpot": "$22K"
+    },
     {
       "date": "Dec 8, 2026",
       "nums": [
@@ -1459,18 +1471,6 @@
       "spec": [
         5,
         9
-      ],
-      "jackpot": "$22K"
-    },
-    {
-      "date": "Nov 24, 2026",
-      "nums": [
-        2,
-        16
-      ],
-      "spec": [
-        9,
-        13
       ],
       "jackpot": "$22K"
     }
