@@ -425,6 +425,18 @@
   ],
   "ny_take5": [
     {
+      "date": "Dec 10, 2026",
+      "nums": [
+        13,
+        17,
+        22,
+        34,
+        36
+      ],
+      "spec": null,
+      "jackpot": ""
+    },
+    {
       "date": "Dec 9, 2026",
       "nums": [
         4,
@@ -588,18 +600,6 @@
         31,
         33,
         37
-      ],
-      "spec": null,
-      "jackpot": ""
-    },
-    {
-      "date": "Nov 25, 2026",
-      "nums": [
-        3,
-        24,
-        26,
-        29,
-        36
       ],
       "spec": null,
       "jackpot": ""
@@ -1051,6 +1051,18 @@
   ],
   "millionaireforlife": [
     {
+      "date": "Dec 10, 2026",
+      "nums": [
+        8,
+        19,
+        21,
+        22,
+        38
+      ],
+      "spec": null,
+      "jackpot": "$1M/year"
+    },
+    {
       "date": "Dec 9, 2026",
       "nums": [
         1,
@@ -1277,23 +1289,23 @@
       ],
       "spec": null,
       "jackpot": "$1M/year"
-    },
-    {
-      "date": "Nov 20, 2026",
-      "nums": [
-        2,
-        6,
-        19,
-        20,
-        30
-      ],
-      "spec": null,
-      "jackpot": "$1M/year"
     }
   ],
-  "_updated": "2026-12-10T17:42:07Z",
+  "_updated": "2026-12-11T18:59:28Z",
   "_source": "GitHub Actions \u2014 v8 with nosyapi",
   "2by2": [
+    {
+      "date": "Dec 10, 2026",
+      "nums": [
+        22,
+        26
+      ],
+      "spec": [
+        16,
+        24
+      ],
+      "jackpot": "$22K"
+    },
     {
       "date": "Dec 9, 2026",
       "nums": [
@@ -1459,18 +1471,6 @@
       "spec": [
         4,
         19
-      ],
-      "jackpot": "$22K"
-    },
-    {
-      "date": "Nov 25, 2026",
-      "nums": [
-        8,
-        14
-      ],
-      "spec": [
-        5,
-        9
       ],
       "jackpot": "$22K"
     }
