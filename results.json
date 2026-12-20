@@ -243,6 +243,18 @@
   ],
   "megamillions": [
     {
+      "date": "Dec 18, 2026",
+      "nums": [
+        17,
+        48,
+        50,
+        55,
+        70
+      ],
+      "spec": 13,
+      "jackpot": ""
+    },
+    {
       "date": "Dec 15, 2026",
       "nums": [
         10,
@@ -408,18 +420,6 @@
         68
       ],
       "spec": 17,
-      "jackpot": ""
-    },
-    {
-      "date": "Oct 27, 2026",
-      "nums": [
-        14,
-        19,
-        21,
-        45,
-        67
-      ],
-      "spec": 3,
       "jackpot": ""
     }
   ],
@@ -869,6 +869,18 @@
   ],
   "lottoamerica": [
     {
+      "date": "Dec 19, 2026",
+      "nums": [
+        8,
+        18,
+        27,
+        42,
+        50
+      ],
+      "spec": 1,
+      "jackpot": ""
+    },
+    {
       "date": "Dec 16, 2026",
       "nums": [
         14,
@@ -1034,18 +1046,6 @@
         42
       ],
       "spec": 3,
-      "jackpot": ""
-    },
-    {
-      "date": "Nov 14, 2026",
-      "nums": [
-        5,
-        9,
-        50,
-        51,
-        52
-      ],
-      "spec": 6,
       "jackpot": ""
     }
   ],
@@ -1291,9 +1291,45 @@
       "jackpot": "$1M/year"
     }
   ],
-  "_updated": "2026-12-17T09:15:00Z",
+  "_updated": "2026-12-20T08:59:17Z",
   "_source": "GitHub Actions \u2014 v8 with nosyapi",
   "2by2": [
+    {
+      "date": "Dec 19, 2026",
+      "nums": [
+        4,
+        25
+      ],
+      "spec": [
+        3,
+        18
+      ],
+      "jackpot": "$22K"
+    },
+    {
+      "date": "Dec 18, 2026",
+      "nums": [
+        2,
+        14
+      ],
+      "spec": [
+        18,
+        19
+      ],
+      "jackpot": "$22K"
+    },
+    {
+      "date": "Dec 17, 2026",
+      "nums": [
+        13,
+        17
+      ],
+      "spec": [
+        17,
+        19
+      ],
+      "jackpot": "$22K"
+    },
     {
       "date": "Dec 16, 2026",
       "nums": [
@@ -1435,42 +1471,6 @@
       "spec": [
         19,
         26
-      ],
-      "jackpot": "$22K"
-    },
-    {
-      "date": "Dec 4, 2026",
-      "nums": [
-        16,
-        19
-      ],
-      "spec": [
-        2,
-        14
-      ],
-      "jackpot": "$22K"
-    },
-    {
-      "date": "Dec 3, 2026",
-      "nums": [
-        3,
-        4
-      ],
-      "spec": [
-        10,
-        16
-      ],
-      "jackpot": "$22K"
-    },
-    {
-      "date": "Dec 2, 2026",
-      "nums": [
-        10,
-        21
-      ],
-      "spec": [
-        14,
-        15
       ],
       "jackpot": "$22K"
     }
