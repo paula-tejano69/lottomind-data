@@ -869,6 +869,18 @@
   ],
   "lottoamerica": [
     {
+      "date": "Dec 23, 2026",
+      "nums": [
+        2,
+        13,
+        16,
+        20,
+        31
+      ],
+      "spec": 5,
+      "jackpot": ""
+    },
+    {
       "date": "Dec 21, 2026",
       "nums": [
         3,
@@ -1034,18 +1046,6 @@
         41
       ],
       "spec": 7,
-      "jackpot": ""
-    },
-    {
-      "date": "Nov 18, 2026",
-      "nums": [
-        6,
-        9,
-        36,
-        47,
-        50
-      ],
-      "spec": 1,
       "jackpot": ""
     }
   ],
@@ -1291,9 +1291,21 @@
       "jackpot": "$1M/year"
     }
   ],
-  "_updated": "2026-12-23T09:32:46Z",
+  "_updated": "2026-12-24T09:49:34Z",
   "_source": "GitHub Actions \u2014 v8 with nosyapi",
   "2by2": [
+    {
+      "date": "Dec 23, 2026",
+      "nums": [
+        6,
+        9
+      ],
+      "spec": [
+        1,
+        25
+      ],
+      "jackpot": "$22K"
+    },
     {
       "date": "Dec 22, 2026",
       "nums": [
@@ -1459,18 +1471,6 @@
       "spec": [
         6,
         8
-      ],
-      "jackpot": "$22K"
-    },
-    {
-      "date": "Dec 8, 2026",
-      "nums": [
-        9,
-        14
-      ],
-      "spec": [
-        3,
-        23
       ],
       "jackpot": "$22K"
     }
